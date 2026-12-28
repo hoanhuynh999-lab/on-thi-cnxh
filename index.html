@@ -1,52 +1,192 @@
-<!doctype html><html lang=vi><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>Ôn thi CNXHKH</title>
+<!doctype html><html lang="vi"><meta charset=utf-8><meta name="viewport" content="width=device-width,initial-scale=1"><title>Ôn thi CNXHKH · 300 câu</title>
 <style>
-*{box-sizing:border-box}body{margin:auto;max-width:800px;padding:20px;background:#f6f4f0;color:#222942;font:16px/1.55 system-ui}header,section{padding:clamp(16px,4vw,30px);border-radius:22px;margin:15px 0;background:white}header{background:linear-gradient(120deg,#77172e,#bc3041);color:white}header b{color:#ffe39c;letter-spacing:2px;font-size:13px}h1{font-size:clamp(23px,5vw,34px);margin:8px 0}h2{font-size:20px}button,select{font:inherit;padding:12px;border:1px solid #dddfe6;border-radius:12px;background:white;color:inherit;cursor:pointer;margin:5px 0}select,.opt{width:100%;text-align:left}button:hover{border-color:#ab233d}.main,.sel{background:#a31d36;color:white;font-weight:600}.main{padding:12px 21px}input{accent-color:#a31d36}label{display:block;margin:10px 0}small{color:#62697d}.ok{background:#d9f6e9;color:#116042}.bad{background:#ffe6ea;color:#a31d36}nav{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}.map button{width:41px;padding:7px;margin:4px}.cur{outline:2px solid #a31d36}progress{width:100%;accent-color:#ab233d}article{border-top:1px solid #ddd;padding:15px 0}strong{color:#a31d36;font-size:32px}
+*{box-sizing:border-box}body{margin:auto;background:#f7f5f1;color:#222a38;font:16px/1.55 system-ui;max-width:940px;padding:16px}header,section{border-radius:20px;padding:clamp(16px,4vw,30px);margin:14px 0;background:white;border:1px solid #eae6de}header{color:white;background:radial-gradient(circle at 90% 120%,#ffffff10 26%,transparent 26.2%,transparent 30%,#ffffff0c 30.2%,#ffffff0c 35%,transparent 35.2%),linear-gradient(120deg,#761531,#bc3242)}header b{color:#ffe7ab;letter-spacing:2px;font-size:13px}h1{font-size:clamp(23px,4vw,34px);margin:7px 0}h2{font-size:20px;line-height:1.5;margin:12px 0 18px}button,select{font:inherit;color:inherit;padding:12px;background:white;border:1px solid #dcdee4;border-radius:11px;cursor:pointer;max-width:100%}button:hover{border-color:#a0233d}button:disabled{opacity:.4}.main,.sel{background:#a2233c;color:white;font-weight:bold}select,.opt,.wide{width:100%;margin:5px 0}.opt{text-align:left;display:flex;gap:14px;align-items:center}.opt b{padding:4px 10px;background:#8882;border-radius:8px}label{display:block;margin:9px 0;font-weight:600;font-size:14px}select{font-weight:400;font-size:16px}input{accent-color:#a2233c}small,footer{color:#687182;font-size:14px}nav{display:flex;align-items:center;justify-content:space-between;gap:6px;flex-wrap:wrap}.grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}.ok{background:#e2f6ee;color:#116044;border-color:#65b897}.bad{background:#ffe9ea;color:#99152b;border-color:#ed909c}.why{background:#f6f5ef;padding:14px;border-radius:12px;margin:12px 0}.map{max-height:230px;overflow:auto;margin:12px 0}.map button{margin:4px;width:46px;padding:8px 0}.cur{outline:2px solid #a2233c;outline-offset:1px}progress{width:100%;accent-color:#a2233c;height:11px}article{border-top:1px solid #ddd;padding:14px 0}strong{font-size:32px;color:#a2233c}footer{text-align:center}summary{cursor:pointer;margin-top:18px}#clock{font-variant-numeric:tabular-nums;color:#a2233c;font-weight:bold}@media(max-width:660px){.grid{display:block}body{padding:8px}button{padding:10px}h2{font-size:18px}}
 </style>
-<header><b>★ &nbsp; ÔN THI • CNXHKH</b><h1>Chủ nghĩa xã hội khoa học</h1>Chương 2 – 7 &nbsp; · &nbsp; 30 câu luyện tập</header><main id="app"></main>
+<header><b>★ &nbsp; ÔN THI • CNXHKH</b><h1>Chủ nghĩa xã hội khoa học</h1>Chương 2–7 &nbsp; · &nbsp; 300 câu &nbsp; · &nbsp; 150 ý trọng tâm</header><main id="app"></main><footer>Câu hỏi tham khảo theo 6 bài giảng · Số trang tính từ trang đầu mỗi PDF</footer>
 <script>
-const data=`7|Giai cấp công nhân hình thành gắn với quá trình nào?|Phát triển đại công nghiệp hiện đại|Hình thành thị tộc|Ra đời chế độ phong kiến|Phát triển kinh tế tự cấp
-10|Giành chính quyền thuộc nội dung nào của sứ mệnh lịch sử của giai cấp công nhân?|Chính trị – xã hội|Kinh tế|Văn hóa – tư tưởng|Khoa học kỹ thuật
-13|Nhân tố chủ quan quan trọng nhất để công nhân thực hiện thắng lợi sứ mệnh lịch sử là gì?|Đảng Cộng sản|Số lượng công nhân|Tự động hóa|Quy mô thị trường
-16|Xu hướng nào phản ánh sự biến đổi của công nhân hiện nay?|Trí tuệ hóa ngày càng tăng|Giảm trình độ chuyên môn|Chuyển hoàn toàn sang thủ công|Tách khỏi công nghiệp
-22|Giai cấp công nhân Việt Nam hiện nay biến đổi ra sao?|Tăng số lượng và nâng cao chất lượng|Chỉ tăng trong khu vực nhà nước|Đồng nhất về nghề nghiệp|Chuyển hẳn sang nông nghiệp
-7|Mâu thuẫn kinh tế cơ bản của chủ nghĩa tư bản theo Mác – Lênin là gì?|Sản xuất xã hội hóa cao với chiếm hữu tư nhân tư bản chủ nghĩa|Nông nghiệp với công nghiệp|Thị trường nội địa với quốc tế|Lao động trí óc với chân tay
-13|Bản chất thời kỳ quá độ lên CNXH là gì?|Cải biến cách mạng sâu sắc xã hội cũ thành xã hội mới|Hoàn thành chủ nghĩa cộng sản|Chỉ thay đổi quản lý kinh tế|Xóa ngay mọi yếu tố cũ
-16|Đặc điểm tư tưởng của thời kỳ quá độ là gì?|Nhiều hệ tư tưởng cùng tồn tại|Tư tưởng cũ biến mất ngay|Chỉ có tư tưởng phong kiến|Không còn đấu tranh tư tưởng
-19|Việt Nam quá độ lên CNXH từ xã hội nào?|Thuộc địa, nửa phong kiến|Tư bản phát triển cao|Đã hoàn thành công nghiệp hóa|Kinh tế tri thức phát triển toàn diện
-22|Theo Đại hội XI, công nghiệp hóa, hiện đại hóa cần gắn với điều gì?|Kinh tế tri thức và bảo vệ tài nguyên, môi trường|Thu hẹp hợp tác quốc tế|Duy trì sản xuất nhỏ|Chỉ phát triển công nghiệp nặng
-7|Cộng đồng thị tộc bầu thủ lĩnh quân sự qua hình thức nào?|Đại hội nhân dân|Quốc hội|Hội đồng bộ trưởng|Nghị viện
-7|Nền dân chủ nào đầu tiên được tổ chức thành nhà nước?|Chủ nô|Nguyên thủy|Tư sản|Xã hội chủ nghĩa
-10|Cơ sở kinh tế của dân chủ XHCN là gì?|Sở hữu xã hội về tư liệu sản xuất chủ yếu|Tư hữu tuyệt đối|Sở hữu ruộng đất của địa chủ|Sở hữu nô lệ
-16|Dân chủ XHCN có vai trò gì đối với nhà nước XHCN?|Là cơ sở, nền tảng|Thay thế toàn bộ nhà nước|Chỉ tác động đến kinh tế|Hoàn toàn độc lập
-25|Ai làm chủ Nhà nước pháp quyền XHCN Việt Nam?|Nhân dân lao động|Riêng công chức|Riêng trí thức|Riêng doanh nhân
-10|Cơ cấu xã hội – giai cấp biến đổi thế nào trong thời kỳ quá độ?|Đa dạng, xuất hiện tầng lớp mới|Lập tức còn một giai cấp|Giữ nguyên cơ cấu cũ|Không còn phân hóa
-10|Các giai cấp, tầng lớp quan hệ thế nào trong thời kỳ quá độ?|Vừa đấu tranh vừa liên minh|Chỉ đấu tranh|Hoàn toàn tách biệt|Không khác biệt lợi ích
-16|Giai cấp nào đi đầu trong công nghiệp hóa, hiện đại hóa Việt Nam?|Công nhân|Nông dân|Địa chủ|Tư sản
-19|Lực lượng nào được gọi là lực lượng lao động sáng tạo đặc biệt quan trọng?|Đội ngũ trí thức|Doanh nhân|Nông dân|Tiểu thương
-25|Trong liên kết 4 nhà, ngoài nhà nông, Nhà nước và doanh nghiệp còn có ai?|Nhà khoa học|Nhà báo|Nhà trường|Nhà đầu tư nước ngoài
-7|Đặc trưng nào thể hiện việc tự xác định mình thuộc về một tộc người?|Ý thức tự giác tộc người|Địa giới hành chính|Quốc tịch|Trình độ kinh tế
-13|Nội dung nào thuộc Cương lĩnh dân tộc của chủ nghĩa Mác – Lênin?|Liên hiệp công nhân tất cả các dân tộc|Đồng nhất văn hóa|Phân quyền theo dân số|Tách biệt phong trào công nhân
-22|Sự bất lực trước thiên nhiên khi sản xuất còn thấp phản ánh nguồn gốc nào của tôn giáo?|Tự nhiên, kinh tế – xã hội|Tâm lý cá nhân|Pháp luật|Hành chính
-25|Tôn giáo biến đổi theo từng thời đại thể hiện tính gì?|Lịch sử|Quần chúng|Chính trị|Pháp lý
-28|Nguyên tắc nào đúng khi giải quyết vấn đề tôn giáo?|Tôn trọng tự do tín ngưỡng và không tín ngưỡng|Bắt buộc theo đạo|Xóa ngay mọi tín ngưỡng|Ưu tiên người theo đạo
-7|Vai trò nào của gia đình gắn trực tiếp với hạnh phúc cá nhân?|Tổ ấm của mỗi người|Đơn vị hành chính|Cơ quan quản lý|Tổ chức chính trị
-10|Cha mẹ dạy con chuẩn mực đạo đức thuộc chức năng nào?|Nuôi dưỡng, giáo dục|Tái sản xuất con người|Kinh tế, tiêu dùng|Sản xuất hàng hóa
-16|Nâng cao dân trí thuộc cơ sở nào để xây dựng gia đình?|Văn hóa|Kinh tế|Sinh học|Địa lý
-19|Mô hình nào dần thay thế gia đình truyền thống ở Việt Nam?|Gia đình hạt nhân|Gia đình nhiều thế hệ|Gia đình đại tông|Gia đình mở rộng nhiều nhánh
-19|Quy mô gia đình Việt Nam hiện có xu hướng nào?|Thu nhỏ, thường có hai thế hệ|Mở rộng thành năm thế hệ|Tất cả chỉ còn một thế hệ|Giữ nguyên quy mô truyền thống`.split('\n').map((r,i)=>({c:2+Math.floor(i/5),r:r.split('|')}));
-const $=id=>document.getElementById(id),show=h=>$('app').innerHTML='<section>'+h+'</section>',mix=a=>{for(let i=a.length-1;i;i--){let j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
-let s,t;try{s=JSON.parse(localStorage.cnxh30)}catch{}
-function save(){try{localStorage.cnxh30=JSON.stringify(s)}catch{}}
-function home(){clearInterval(t);show((s?'<button onclick="render()">'+(s.done?'Xem kết quả gần nhất':'Tiếp tục bài đang làm')+' →</button>':'')+'<h2>Chọn nội dung ôn tập</h2><select id="ch" onchange="numbers()"><option value="0">Tất cả các chương</option>'+['Giai cấp công nhân','Thời kỳ quá độ','Dân chủ và nhà nước','Liên minh giai cấp','Dân tộc và tôn giáo','Gia đình'].map((v,i)=>'<option value="'+(i+2)+'">Chương '+(i+2)+' · '+v+'</option>').join('')+'</select><nav><select id="n" style="width:32%"></select><select id="mode" style="width:64%"><option value="0">Ôn tập · Chấm ngay</option>'+[5,10,15,30,45,60].map(n=>'<option value="'+n+'">Thi thử · '+n+' phút</option>').join('')+'</select></nav><label><input type=checkbox checked id="shuffle"> Đảo câu hỏi và đáp án</label><button class="main" onclick="start()">Bắt đầu làm bài →</button><p><small>Biên soạn theo 6 bài giảng chương 2–7. Mỗi câu có trang PDF để đối chiếu. Bài mới sẽ thay tiến độ cũ trên trình duyệt này.</small></p>');numbers()}
-function numbers(){$('n').innerHTML=(+$('ch').value?[5]:[30,25,20,15,10,5]).map(n=>'<option value="'+n+'">'+n+' câu</option>').join('')}
-function start(retry){let m=retry?0:+$('mode').value,a=retry||data.filter(x=>!+$('ch').value||x.c==$('ch').value),r=retry||$('shuffle').checked;if(r)mix(a);if(!retry)a=a.slice(0,+$('n').value);s={i:0,end:m?Date.now()+60000*m:0,a:a.map(x=>({...x,p:null,o:r?mix([2,3,4,5]):[3,5,2,4].map(v=>2+(v-2+data.findIndex(y=>y.r===x.r))%4)}))};render()}
-function tick(){let n=Math.ceil((s.end-Date.now())/1000);if(n<=0){s.done=true;render();return}$('time').textContent=Math.floor(n/60)+':'+String(n%60).padStart(2,'0')}
-function go(i){s.i=i;render();scrollTo(0,0)}
-function pick(v){let x=s.a[s.i];if(s.end||!x.p){x.p=v;render()}}
-function finish(){if(confirm('Còn '+s.a.filter(x=>!x.p).length+' câu chưa chọn. Nộp bài ngay?')){s.done=true;render()}}
-function ref(x){return 'Chương '+x.c+' · PDF trang '+x.r[0]}
-function render(){clearInterval(t);save();let {i,a,end}=s,x=a[i],n=a.length,k=a.filter(y=>y.p===2).length,d=a.filter(y=>y.p).length;
-if(s.done){show('<nav><strong>'+(10*k/n).toFixed(2)+'/10</strong><button onclick="home()">Trang chủ</button></nav><p>'+k+' đúng · '+(d-k)+' sai · '+(n-d)+' bỏ trống</p>'+(k<n?'<button class="main" onclick="start(s.a.filter(y=>y.p!==2))">Ôn lại câu sai và bỏ trống</button>':'')+'<h2>Đối chiếu đáp án</h2>'+a.map((y,j)=>'<article><small>'+ref(y)+'</small><p><b>'+(j+1)+'. '+y.r[1]+'</b></p>'+(y.p!==2?'<p class="bad">'+(y.p?'Bạn chọn · '+y.r[y.p]:'Bỏ trống')+'</p>':'')+'<div class="ok">✓ '+y.r[2]+'</div></article>').join(''));scrollTo(0,0);return}
-show('<nav><button onclick="home()">← Trang chủ</button><b>Câu '+(i+1)+'/'+n+'</b><b id="time">'+k+' đúng</b></nav><progress value="'+d+'" max="'+n+'"></progress><small>Chương '+x.c+' · Đã chọn '+d+'/'+n+'</small><h2>'+x.r[1]+'</h2>'+x.o.map((v,j)=>'<button onclick="pick('+v+')" class="opt '+(!end&&x.p?(v===2?'ok':v===x.p?'bad':''):v===x.p?'sel':'')+'"><b>'+'ABCD'[j]+'.</b> '+x.r[v]+'</button>').join('')+(!end&&x.p?'<p>'+(x.p===2?'✓ Chính xác':'Đáp án đúng · '+x.r[2])+'<br><small>'+ref(x)+'</small></p>':'')+'<nav><button '+(!i?'disabled':'')+' onclick="go(s.i-1)">← Trước</button><button onclick="finish()">Nộp bài</button>'+(i<n-1?'<button class="main" onclick="go(s.i+1)">Tiếp →</button>':'')+'</nav><hr><div class="map">'+a.map((y,j)=>'<button class="'+(j===i?'cur ':'')+(y.p?(end?'sel':y.p===2?'ok':'bad'):'')+'" onclick="go('+j+')">'+(j+1)+'</button>').join('')+'</div>');if(end){t=setInterval(tick,500);tick()}}
+const facts=`
+5|Phương diện kinh tế – xã hội|Xét cách công nhân tham gia sản xuất công nghiệp|Một kỹ thuật viên trực tiếp vận hành dây chuyền tự động
+5|Phương diện chính trị – xã hội trong CNTB|Xét vị thế làm thuê do thiếu tư liệu sản xuất chủ yếu|Người lao động phải bán sức lao động cho chủ xưởng
+6|Tính tổ chức và kỷ luật|Sản xuất liên hoàn đòi hỏi phối hợp theo quy trình|Các tổ tuân thủ giờ giao ca để dây chuyền không gián đoạn
+7|Nguồn gốc công nghiệp của giai cấp công nhân|Đại công nghiệp tạo ra một tập đoàn lao động ổn định|Sự mở rộng nhà máy hình thành lực lượng thợ công nghiệp
+16|Xu hướng trí tuệ hóa|Lao động hiện đại đòi hỏi ngày càng nhiều tri thức|Thợ cơ khí học lập trình robot để điều khiển máy
+9|Sứ mệnh kinh tế|Tạo tiền đề vật chất cho xã hội mới|Công nhân cải tiến công nghệ để nâng năng suất xã hội
+10|Sứ mệnh chính trị – xã hội|Trọng tâm là giành và tổ chức quyền lực nhà nước|Người lao động tham gia xây dựng chính quyền mới
+11|Sứ mệnh văn hóa – tư tưởng|Xây dựng hệ giá trị mới dựa trên lao động và công bằng|Tập thể đấu tranh với tư tưởng coi thường lao động
+12|Điều kiện khách quan về kinh tế|Địa vị trong nền sản xuất hiện đại quy định vai trò lịch sử|Công nhân đại diện cho lực lượng sản xuất tiên tiến
+13|Điều kiện chủ quan về tổ chức lãnh đạo|Đội tiên phong chính trị là nhân tố chủ quan quan trọng nhất|Đảng Cộng sản định hướng phong trào công nhân
+13|Sự phát triển của bản thân giai cấp công nhân|Năng lực thực hiện sứ mệnh phụ thuộc cả số lượng và chất lượng|Đội ngũ thợ tăng về quy mô lẫn trình độ nghề
+13|Liên minh giữa các lực lượng lao động|Sức mạnh chung hình thành qua hợp tác giữa các giai cấp, tầng lớp|Công nhân phối hợp với nông dân và trí thức
+15|Điểm tương đồng với thế kỷ XIX|Vai trò hàng đầu trong lực lượng sản xuất vẫn được duy trì|Dù công nghệ thay đổi, công nhân vẫn giữ vị trí chủ chốt trong sản xuất
+16|Biến đổi về trình độ nghề nghiệp|Chuẩn đào tạo công nhân ngày càng cao|Nhà máy chuyển sang tuyển thợ có chứng chỉ kỹ thuật số
+18|Đấu tranh chính trị ở nước tư bản|Mục tiêu trước mắt gắn với quyền lợi dân sinh và dân chủ|Công đoàn đấu tranh đòi quyền tham gia quyết định điều kiện làm việc
+21|Bối cảnh ra đời của công nhân Việt Nam|Sự hình thành gắn với chính sách khai thác thuộc địa của Pháp|Các mỏ thuộc địa tập trung đông đảo lao động làm thuê
+21|Thứ tự hình thành giai cấp ở Việt Nam|Công nhân xuất hiện trước tư sản dân tộc|Khi tư sản Việt Nam chưa thành giai cấp, đội ngũ công nhân đã ra đời
+21|Quan hệ lợi ích giai cấp và dân tộc|Quyền lợi công nhân gắn chặt với vận mệnh đất nước|Phong trào thợ kết hợp yêu cầu giai cấp với mục tiêu độc lập
+22|Biến đổi quy mô công nhân Việt Nam|Số người trong đội ngũ lao động công nghiệp tăng nhanh|Khu công nghiệp mới thu hút thêm hàng nghìn công nhân
+23|Cơ chế lãnh đạo cách mạng Việt Nam|Giai cấp công nhân lãnh đạo thông qua đội tiên phong|Đảng Cộng sản Việt Nam đề ra đường lối cách mạng
+24|Nhiệm vụ kinh tế ở Việt Nam|Phát huy nguồn lao động chủ yếu cho công nghiệp hóa|Công nhân làm chủ dây chuyền sản xuất thiết bị trong nước
+25|Nhiệm vụ chính trị ở Việt Nam|Củng cố vai trò lãnh đạo của Đảng và hệ thống chính trị|Tổ chức đảng trong doanh nghiệp được kiện toàn
+26|Nhiệm vụ văn hóa ở Việt Nam|Xây dựng nền văn hóa tiên tiến mang bản sắc dân tộc|Công nhân gìn giữ giá trị văn hóa Việt trong giao lưu quốc tế
+27|Phương hướng nâng cao chất lượng công nhân|Phát triển đội ngũ có tay nghề và năng lực đáp ứng đổi mới|Chương trình dài hạn nâng kỹ năng cho thợ chuyển nghề
+28|Quan điểm về vị trí giai cấp công nhân|Kiên định vai trò giai cấp lãnh đạo cách mạng|Đề án xây dựng giai cấp xác định công nhân giữ vai trò lãnh đạo
+5|CNXH với tư cách phong trào|Nhấn mạnh hoạt động thực tiễn của quần chúng|Người lao động tập hợp đấu tranh chống áp bức
+5|CNXH với tư cách trào lưu tư tưởng|Nhấn mạnh hệ thống quan niệm về xã hội tốt đẹp|Các nhà tư tưởng phác họa lý tưởng về xã hội công bằng
+5|CNXH với tư cách khoa học|Nghiên cứu quy luật và điều kiện chuyển biến xã hội|Nhà nghiên cứu phân tích quy luật ra đời xã hội mới
+5|CNXH với tư cách chế độ xã hội|Xét cách tổ chức thực tế các quan hệ xã hội|Bài viết mô tả thiết chế và quan hệ sở hữu của xã hội mới
+6|Phân kỳ hình thái cộng sản chủ nghĩa|Phân biệt giai đoạn thấp và giai đoạn cao|Sơ đồ đặt chủ nghĩa xã hội ở giai đoạn đầu của hình thái mới
+7|Điều kiện kinh tế ra đời CNXH|Sản xuất xã hội hóa mâu thuẫn với chiếm hữu tư nhân tư bản|Sản phẩm do hàng vạn người làm ra nhưng tư liệu chủ yếu thuộc số ít chủ tư bản
+8|Điều kiện chính trị – xã hội ra đời CNXH|Mâu thuẫn kinh tế biểu hiện thành đối kháng giai cấp|Xung đột lợi ích giữa vô sản và tư sản phát triển thành đấu tranh chính trị
+9|Mục tiêu giải phóng con người|Hướng tới xóa áp bức và tạo điều kiện phát triển toàn diện|Mỗi cá nhân có cơ hội phát triển các năng lực của mình
+9|Đặc trưng về chủ thể quyền lực|Nhân dân lao động giữ vị trí làm chủ|Người dân quyết định các công việc chung của xã hội
+9|Đặc trưng văn hóa của CNXH|Kế thừa giá trị dân tộc và tinh hoa nhân loại|Di sản bản địa được gìn giữ cùng thành tựu văn hóa thế giới
+11|Tính tất yếu của thời kỳ quá độ|Cơ sở của xã hội mới cần thời gian để hình thành|Giành chính quyền xong vẫn phải xây dựng cơ sở vật chất mới
+12|Quá độ trực tiếp|Điểm xuất phát là chủ nghĩa tư bản phát triển|Một nước đã đạt trình độ tư bản phát triển chuyển lên CNXH
+12|Quá độ gián tiếp|Điểm xuất phát chưa trải qua chủ nghĩa tư bản phát triển|Một nước tiền tư bản tiến lên CNXH qua nhiều bước trung gian
+13|Thực chất của thời kỳ quá độ|Cải tạo xã hội cũ đồng thời xây dựng xã hội mới trên nhiều mặt|Đổi mới cả kinh tế, chính trị lẫn đời sống tinh thần
+14|Đặc điểm kinh tế thời kỳ quá độ|Nhiều thành phần kinh tế cùng tồn tại|Doanh nghiệp tư nhân hoạt động bên cạnh hợp tác xã và doanh nghiệp nhà nước
+15|Đặc điểm chính trị thời kỳ quá độ|Giai cấp công nhân sử dụng chính quyền để xây dựng xã hội mới|Chính quyền của người lao động tổ chức cải tạo trật tự cũ
+16|Đặc điểm tư tưởng thời kỳ quá độ|Nhiều hệ tư tưởng còn cùng tồn tại|Quan niệm cũ về địa vị xã hội đan xen giá trị mới
+17|Đặc điểm xã hội thời kỳ quá độ|Còn nhiều giai cấp và tầng lớp có lợi ích khác nhau|Công nhân, nông dân và doanh nhân cùng tồn tại
+19|Xuất phát điểm lịch sử của Việt Nam|Nền sản xuất thấp trong xã hội thuộc địa, nửa phong kiến|Đất nước bước vào quá độ với cơ sở công nghiệp nhỏ bé
+20|Bỏ qua chế độ tư bản chủ nghĩa|Bỏ qua việc xác lập địa vị thống trị của quan hệ sản xuất và kiến trúc thượng tầng tư bản|Việt Nam tiếp thu công nghệ tiên tiến mà không xác lập sự thống trị của chế độ tư bản
+22|Công nghiệp hóa gắn với kinh tế tri thức|Hiện đại hóa đi cùng ứng dụng tri thức và bảo vệ môi trường|Nhà máy dùng công nghệ thông minh để giảm tiêu hao tài nguyên
+23|Hoàn thiện thể chế phát triển|Đổi mới đồng bộ các quy tắc và cơ chế vận hành|Rà soát quy định chồng chéo cản trở phát triển
+24|Phát triển nhân lực chất lượng cao|Giáo dục và đào tạo tạo bước đột phá về năng lực con người|Trường đại học đổi mới đào tạo và thu hút nhân tài
+25|Chủ động thích ứng biến đổi khí hậu|Chú trọng phòng ngừa thiên tai và quản lý tài nguyên|Địa phương xây dựng hệ thống cảnh báo lũ và kế hoạch chống hạn
+26|Phát huy sức mạnh đại đoàn kết|Đề cao vai trò chủ thể của nhân dân trong phát triển|Các cộng đồng cùng bàn và đóng góp cho mục tiêu phát triển chung
+7|Dân chủ nguyên thủy|Cộng đồng thị tộc tự quản trước khi có nhà nước|Đại hội nhân dân của bộ lạc bầu thủ lĩnh quân sự
+7|Dân chủ chủ nô|Hình thức dân chủ nhà nước đầu tiên loại nô lệ khỏi quyền chính trị|Công dân tự do được bỏ phiếu còn nô lệ bị loại trừ
+8|Công xã Pari năm 1871|Đánh dấu sự phôi thai của dân chủ XHCN tại Pháp|Một chính quyền công nhân tồn tại ngắn ngủi ở thủ đô nước Pháp
+8|Cách mạng Tháng Mười Nga năm 1917|Mốc chính thức xác lập nền dân chủ XHCN theo bài giảng|Nhà nước Xô viết ra đời sau cuộc cách mạng ở Nga
+19|Cách mạng Tháng Tám năm 1945|Mốc xác lập chế độ dân chủ nhân dân ở Việt Nam|Việt Nam giành chính quyền và thành lập nước Việt Nam Dân chủ Cộng hòa
+9|Bản chất chính trị của dân chủ XHCN|Vai trò lãnh đạo của giai cấp công nhân thông qua Đảng|Đảng Cộng sản định hướng việc thực hiện quyền làm chủ của nhân dân
+10|Bản chất kinh tế của dân chủ XHCN|Sở hữu xã hội về tư liệu sản xuất chủ yếu tạo nền tảng vật chất|Một báo cáo xét quyền sở hữu của xã hội đối với các tư liệu sản xuất then chốt
+11|Bản chất tư tưởng của dân chủ XHCN|Chủ nghĩa Mác – Lênin giữ vai trò nền tảng tư tưởng|Chương trình giáo dục chính trị lấy thế giới quan Mác – Lênin làm cơ sở
+16|Dân chủ là nền tảng của nhà nước XHCN|Quyền làm chủ định hướng cách xây dựng bộ máy nhà nước|Thiết kế cơ quan công quyền xuất phát từ yêu cầu nhân dân làm chủ
+17|Nhà nước là công cụ thực hiện dân chủ|Bộ máy công quyền chuyển quyền làm chủ thành cơ chế thực hiện|Nhà nước tổ chức quy trình để cử tri thực hiện quyền bầu cử
+13|Nguồn gốc nhà nước XHCN|Kết quả đấu tranh giành chính quyền của người lao động|Cách mạng thắng lợi dẫn tới sự ra đời bộ máy quyền lực mới
+14|Bản chất giai cấp của nhà nước XHCN|Quyền lực mang bản chất giai cấp công nhân|Khi phân tích nhà nước, người học xác định giai cấp nào giữ vai trò lãnh đạo
+15|Chức năng đối nội|Phạm vi tác động nằm trong quốc gia|Chính quyền điều phối dịch vụ y tế giữa các tỉnh
+15|Chức năng đối ngoại|Phạm vi tác động là quan hệ với các nước khác|Chính phủ đàm phán hiệp định hợp tác với nước bạn
+15|Phân loại chức năng theo lĩnh vực|Căn cứ vào mặt đời sống mà quyền lực nhà nước tác động|Giáo trình chia nhiệm vụ nhà nước thành kinh tế, chính trị, văn hóa và xã hội
+19|Đại hội VI năm 1986|Đổi mới toàn diện gắn với phát huy dân chủ làm động lực phát triển|Một đại hội của Đảng mở đầu công cuộc đổi mới đất nước
+20|Dân chủ gắn với kỷ cương|Quyền làm chủ được thể chế hóa và bảo đảm bằng pháp luật|Người dân thực hiện quyền góp ý theo quy trình đã được quy định
+21|Dân chủ trực tiếp|Chính người dân quyết định vấn đề chung bằng hành động của mình|Cư dân tự biểu quyết mức đóng góp cho công trình chung
+21|Dân chủ đại diện|Nhân dân thực hiện quyền lực thông qua người được bầu|Đại biểu hội đồng nhân dân thay mặt cử tri quyết định vấn đề địa phương
+22|Luật Thực hiện dân chủ ở cơ sở năm 2022|Văn bản được Quốc hội khóa XV thông qua về thực hiện quyền làm chủ tại cơ sở|Người học tra cứu văn bản luật năm 2022 về dân chủ tại xã và nơi làm việc
+24|Thượng tôn Hiến pháp và pháp luật|Quyền lực công phải chịu sự ràng buộc của pháp luật|Một quyết định hành chính trái luật bị hủy bỏ
+24|Bảo đảm quyền con người|Nhà nước pháp quyền đề cao các quyền và lợi ích của cá nhân|Cơ quan công quyền thiết lập biện pháp bảo vệ quyền riêng tư
+25|Nhà nước của dân, do dân, vì dân|Nhân dân là chủ thể quyền lực và đối tượng được phục vụ|Cơ quan nhà nước lấy lợi ích của người dân làm mục tiêu phục vụ
+25|Phân công và kiểm soát quyền lực|Quyền lực thống nhất đi cùng phối hợp và kiểm soát giữa các cơ quan|Cơ quan lập pháp giám sát hoạt động của cơ quan hành pháp
+27|Xây dựng đội ngũ cán bộ, công chức|Chất lượng nhân sự là một điều kiện để xây dựng nhà nước pháp quyền|Cơ quan hành chính bồi dưỡng năng lực và đạo đức công vụ
+6|Cơ cấu xã hội|Bao gồm các cộng đồng người và hệ thống quan hệ giữa họ|Nhà nghiên cứu lập sơ đồ các nhóm dân cư và liên hệ giữa chúng
+8|Quan hệ với tư liệu sản xuất|Tiêu chí phân biệt giai cấp dựa vào quyền sở hữu và chi phối tư liệu|So sánh chủ sở hữu xưởng với người làm thuê không sở hữu máy móc
+8|Vai trò trong tổ chức lao động|Tiêu chí phân biệt dựa vào vị trí quản lý hay thực hiện công việc|Khảo sát ai điều hành và ai trực tiếp thực hiện sản xuất
+8|Cách hưởng thụ của cải xã hội|Tiêu chí xem xét nguồn và quy mô phần của cải nhận được|Phân tích sự khác nhau giữa thu nhập từ tiền lương và lợi nhuận
+9|Vị trí của cơ cấu xã hội – giai cấp|Cơ cấu này gắn với đảng phái, nhà nước và các quan hệ quyền lực|Giải thích biến động chính trị bằng thay đổi tương quan giai cấp
+10|Đa dạng hóa cơ cấu xã hội|Quá trình chuyển đổi làm nảy sinh các tầng lớp mới|Kinh tế phát triển tạo thêm những nhóm nghề nghiệp chưa từng có
+10|Quan hệ vừa đấu tranh vừa liên minh|Lợi ích chung và riêng cùng tồn tại giữa các lực lượng|Hai nhóm hợp tác sản xuất nhưng thương lượng gay gắt về chia lợi nhuận
+12|Tính tất yếu chính trị của liên minh|Giai cấp trung tâm cần tập hợp lực lượng để đạt mục tiêu chính trị|Một giai cấp vận động các tầng lớp khác cùng tham gia giành chính quyền
+14|Tính đặc thù của cơ cấu giai cấp Việt Nam|Quy luật chung biểu hiện qua điều kiện lịch sử riêng của đất nước|Nghiên cứu vận dụng lý luận chung có xét xuất phát điểm riêng của Việt Nam
+23|Khái niệm liên minh giai cấp, tầng lớp|Sự liên kết, hợp tác và hỗ trợ giữa các lực lượng vì mục tiêu chung|Nhiều tầng lớp lập cơ chế phối hợp và giúp nhau lâu dài
+15|Giai cấp công nhân|Lãnh đạo cách mạng qua đội tiên phong và đại diện cho phương thức sản xuất tiên tiến|Đội ngũ lao động công nghiệp đi đầu trong hiện đại hóa nhà máy
+17|Giai cấp nông dân|Có vị trí chiến lược trong phát triển nông nghiệp và nông thôn|Người trực tiếp canh tác giữ vai trò chủ thể xây dựng nông thôn mới
+19|Đội ngũ trí thức|Lực lượng lao động sáng tạo đặc biệt quan trọng trong hiện đại hóa|Các nhà nghiên cứu phát triển giống cây chịu hạn
+20|Đội ngũ doanh nhân|Tổ chức kinh doanh và góp phần phát triển sản xuất hàng hóa|Người sáng lập doanh nghiệp huy động vốn và mở rộng thị trường
+22|Đội ngũ thanh niên|Lực lượng xung kích và chủ nhân tương lai của đất nước|Đoàn viên trẻ tình nguyện đến địa bàn khó khăn xây dựng công trình
+25|Liên kết ba nhà|Ba bên gồm nhà nông, Nhà nước và doanh nghiệp|Nông hộ ký hợp đồng với công ty dưới sự hỗ trợ của chính quyền, chỉ có ba bên
+25|Liên kết bốn nhà|Mô hình ba bên được bổ sung nhà khoa học|Nông dân, chính quyền, công ty và viện nghiên cứu cùng ký thỏa thuận bốn bên
+25|Liên kết năm nhà|Có nhà quản lý, nhà khoa học, nhà sản xuất, nhà phân phối và người tiêu dùng|Mô hình có người mua cuối cùng tham gia cùng bốn bên quản lý, nghiên cứu, sản xuất và phân phối
+25|Liên kết sáu nhà|Bổ sung ngân hàng và nhà phân phối vào mô hình bốn nhà|Ngân hàng cấp vốn và siêu thị lo đầu ra bên cạnh bốn đối tác ban đầu
+24|Vai trò quyết định của nội dung kinh tế|Lợi ích vật chất là cơ sở để liên minh bền vững|Các bên duy trì hợp tác lâu dài nhờ phân chia lợi ích sản xuất hợp lý
+26|Nội dung chính trị của liên minh|Xây dựng cơ sở chính trị – xã hội cho đại đoàn kết toàn dân|Các tổ chức phối hợp củng cố khối đoàn kết và hệ thống chính trị
+27|Nội dung văn hóa của liên minh|Xây dựng nền văn hóa tiên tiến, đậm đà bản sắc dân tộc|Nhiều tầng lớp cùng giữ gìn di sản và tiếp thu tinh hoa thế giới
+29|Chính sách phát triển công nhân|Nâng chất lượng lực lượng lao động công nghiệp|Doanh nghiệp mở lớp nâng bậc thợ cho người đứng máy
+30|Chính sách phát triển nông dân|Phát huy vai trò chủ thể của người sản xuất nông nghiệp|Hộ canh tác trực tiếp lựa chọn phương án cải tạo đồng ruộng
+32|Chính sách đối với phụ nữ|Bình đẳng giới đi cùng nâng cao đời sống vật chất và tinh thần|Cơ quan xóa rào cản giới trong cơ hội học tập và thăng tiến
+5|Dân tộc theo nghĩa quốc gia|Cộng đồng chính trị – xã hội có lãnh thổ và nhà nước chung|Cụm từ dân tộc Việt Nam chỉ toàn thể cộng đồng quốc gia
+7|Dân tộc theo nghĩa tộc người|Cộng đồng được phân biệt qua ngôn ngữ, văn hóa và ý thức tự giác tộc người|Người Tày được nhắc đến như một cộng đồng văn hóa trong Việt Nam
+8|Xu hướng tách ra lập quốc gia độc lập|Một cộng đồng muốn thoát khỏi sự lệ thuộc để tự lập|Nhân dân thuộc địa đấu tranh thành lập quốc gia có chủ quyền
+8|Xu hướng liên hiệp giữa các dân tộc|Nhu cầu giao lưu thúc đẩy các cộng đồng xích lại gần nhau|Các quốc gia tự nguyện hình thành một liên minh khu vực
+11|Bình đẳng dân tộc|Không dân tộc nào được hưởng đặc quyền vì đông dân hay mạnh hơn|Một cộng đồng ít người được bảo đảm quyền như cộng đồng đông dân
+12|Quyền dân tộc tự quyết|Mỗi dân tộc có quyền lựa chọn vận mệnh và con đường phát triển|Một dân tộc tự lựa chọn thể chế mà không bị bên ngoài áp đặt
+13|Liên hiệp công nhân các dân tộc|Đoàn kết người lao động vượt qua ranh giới dân tộc|Công đoàn nhiều nước phối hợp bảo vệ quyền lợi công nhân
+14|Chênh lệch về quy mô dân số|Số người giữa các tộc người ở Việt Nam rất khác nhau|Bảng điều tra ghi nhận một tộc người có hàng triệu người, nhóm khác chỉ vài nghìn
+14|Cư trú xen kẽ|Các tộc người cùng sinh sống trên nhiều địa bàn|Trong một xã có nhiều cộng đồng tộc người sống cạnh nhau
+14|Đa dạng bản sắc văn hóa|Mỗi tộc người góp nét riêng vào nền văn hóa chung|Lễ hội giới thiệu trang phục và tiếng nói riêng của từng cộng đồng
+20|Bản chất tôn giáo theo quan điểm Mác – Lênin|Hình thái ý thức xã hội phản ánh hiện thực một cách hư ảo|Một lực lượng trần thế được hình dung dưới dạng sức mạnh siêu nhiên
+21|Góc nhìn văn hóa về tôn giáo|Xét tôn giáo như hiện tượng văn hóa do con người tạo ra|Nghiên cứu kiến trúc đền và nghệ thuật nghi lễ như sản phẩm văn hóa
+22|Nguồn gốc tự nhiên, kinh tế – xã hội|Điều kiện vật chất hạn chế khiến con người bất lực trước sức mạnh bên ngoài|Cộng đồng chưa có kỹ thuật trị thủy phụ thuộc sâu sắc vào lũ lụt
+23|Nguồn gốc nhận thức|Khoảng cách giữa cái đã biết và chưa biết tạo chỗ cho giải thích siêu nhiên|Vì chưa hiểu cơ chế nhật thực, người xưa giải thích nó bằng thần thoại
+24|Nguồn gốc tâm lý|Sợ hãi hoặc nhu cầu được an ủi góp phần hình thành niềm tin|Trong lúc bệnh nặng, một người cầu nguyện để tìm sự bình tâm
+25|Tính lịch sử của tôn giáo|Tôn giáo biến đổi cùng điều kiện xã hội từng thời kỳ|So sánh nghi thức của một tôn giáo qua nhiều thế kỷ
+26|Tính quần chúng của tôn giáo|Niềm tin tôn giáo gắn với đời sống tinh thần của đông đảo người dân|Hàng triệu tín đồ cùng tham gia sinh hoạt tôn giáo
+27|Tính chính trị của tôn giáo|Tính chất này xuất hiện khi xã hội phân chia giai cấp|Một lực lượng cầm quyền dùng uy tín tôn giáo để bảo vệ lợi ích giai cấp
+28|Tự do tín ngưỡng và không tín ngưỡng|Tôn trọng cả lựa chọn theo đạo lẫn không theo đạo|Hai người có lựa chọn tín ngưỡng khác nhau đều được tôn trọng
+29|Gắn khắc phục ảnh hưởng tiêu cực với xây dựng xã hội mới|Cần từng bước cải thiện các điều kiện xã hội làm phát sinh tác động tiêu cực|Địa phương kết hợp nâng cao dân trí với cải thiện sinh kế để giảm lệ thuộc vào mê tín
+30|Phân biệt mặt tư tưởng và mặt chính trị|Cần tách niềm tin của tín đồ khỏi mục đích lợi dụng niềm tin|Người xử lý vụ việc phân biệt sinh hoạt đạo bình thường với hành vi lợi dụng đạo
+31|Quan điểm lịch sử cụ thể|Đánh giá vấn đề tôn giáo theo thời điểm và hoàn cảnh cụ thể|Cùng một hiện tượng được xem xét riêng theo bối cảnh từng địa phương
+33|Quan hệ giữa các tôn giáo ở Việt Nam|Nhiều tôn giáo đan xen và chung sống hòa bình|Các cộng đồng khác đạo cùng tham gia hoạt động thiện nguyện trong khu phố
+35|Vai trò của chức sắc|Người giữ vị trí trong giáo hội có uy tín và ảnh hưởng tới tín đồ|Một vị chức sắc vận động tín đồ giúp đồng bào vùng lũ
+36|Quan hệ quốc tế của tôn giáo Việt Nam|Các tổ chức trong nước có liên hệ với cá nhân, tổ chức tôn giáo nước ngoài|Một giáo hội Việt Nam giao lưu với tổ chức cùng tôn giáo ở nước khác
+5|Khái niệm gia đình|Cộng đồng đặc biệt hình thành từ hôn nhân, huyết thống và nuôi dưỡng|Khi xác định thành viên, người nghiên cứu xét cả quan hệ vợ chồng, con đẻ và con nuôi
+6|Gia đình là tế bào xã hội|Sự tồn tại và phát triển của xã hội gắn với từng đơn vị gia đình|Sự ổn định của nhiều hộ tạo nền tảng cho cộng đồng bền vững
+7|Gia đình là tổ ấm|Đề cao nơi đem lại hạnh phúc và sự hài hòa cho cá nhân|Một sinh viên tìm thấy cảm giác an toàn khi trở về nhà
+8|Gia đình là cầu nối cá nhân với xã hội|Qua gia đình, cá nhân bước vào các mối quan hệ rộng hơn|Cha mẹ đưa con tham gia sinh hoạt khu phố lần đầu
+9|Chức năng tái sản xuất con người|Chức năng đặc thù giúp duy trì các thế hệ|Một cặp vợ chồng sinh con, góp phần duy trì dân số
+10|Chức năng nuôi dưỡng, giáo dục|Chăm sóc và dạy dỗ giúp hình thành nhân cách|Cha mẹ hướng dẫn con biết xin lỗi và chịu trách nhiệm
+11|Chức năng kinh tế và tổ chức tiêu dùng|Gia đình tham gia sản xuất và phân bổ nguồn lực cho sinh hoạt|Cả nhà lập ngân sách từ thu nhập của cửa hàng gia đình
+12|Chức năng đáp ứng nhu cầu tâm sinh lý|Tình cảm giữa các thành viên được duy trì qua sự quan tâm thường xuyên|Anh chị em lắng nghe và động viên nhau khi gặp biến cố
+14|Cơ sở kinh tế của xây dựng gia đình|Sự phát triển lực lượng sản xuất và quan hệ sản xuất mới tạo nền tảng vật chất|Bài phân tích liên hệ thay đổi chế độ sở hữu với giảm lệ thuộc kinh tế trong gia đình
+15|Cơ sở chính trị – xã hội của xây dựng gia đình|Nhà nước và thiết chế xã hội bảo đảm các quyền của thành viên|Nhà nước xây dựng cơ chế bảo vệ quyền của phụ nữ và trẻ em
+16|Cơ sở văn hóa của xây dựng gia đình|Giáo dục và nâng cao dân trí giúp hình thành nhận thức mới|Chương trình phổ cập kiến thức làm cha mẹ được triển khai rộng rãi
+17|Hôn nhân tự nguyện|Quyết định kết hôn xuất phát từ sự đồng thuận của hai người|Một đôi bạn tự quyết định đến với nhau dù gia đình từng sắp đặt người khác
+17|Hôn nhân một vợ một chồng|Quan hệ hôn nhân mang tính duy nhất giữa hai người tại một thời điểm|Người đang có vợ không xác lập thêm quan hệ vợ chồng với người khác
+17|Bình đẳng vợ chồng|Hai người có vị thế ngang nhau trong đời sống hôn nhân|Vợ và chồng cùng quyết định nơi ở, không bên nào áp đặt
+17|Hôn nhân được bảo đảm về pháp lý|Quan hệ hôn nhân được xác lập và bảo vệ bằng thủ tục pháp luật|Hai người thực hiện đăng ký kết hôn tại cơ quan có thẩm quyền
+19|Thu nhỏ quy mô gia đình|Gia đình hạt nhân có xu hướng thay thế gia đình truyền thống đông thế hệ|Một cặp vợ chồng cùng con sống riêng thay vì ở chung đại gia đình
+20|Biến đổi quan niệm sinh con|Giảm nhu cầu đông con và nhất thiết phải có con trai|Cặp vợ chồng hài lòng với một con gái và không chịu áp lực sinh thêm
+21|Chuyển đổi kinh tế hộ|Sản xuất hàng hóa dần thay thế tự cấp tự túc|Gia đình trồng rau theo đơn đặt hàng thay vì chỉ để ăn
+22|Đổi mới nội dung giáo dục gia đình|Bên cạnh đạo đức, cha mẹ chú trọng kiến thức khoa học và kỹ năng hội nhập|Phụ huynh đầu tư cho con học ngoại ngữ và công nghệ
+23|Bình đẳng trong chăm sóc cha mẹ già|Con trai và con gái cùng có trách nhiệm phụng dưỡng|Các anh chị em cùng thu xếp chăm cha mẹ thay vì giao riêng cho con trai
+24|Thay đổi mô hình chủ hộ|Vai trò đứng đầu gia đình không còn mặc định thuộc nam giới|Một gia đình thống nhất để người vợ đứng tên chủ hộ
+26|Nâng cao nhận thức xã hội về gia đình|Tăng cường lãnh đạo và tuyên truyền về vai trò xây dựng gia đình|Địa phương tổ chức truyền thông về trách nhiệm xây dựng gia đình
+26|Nâng cao đời sống vật chất hộ gia đình|Phát triển kinh tế – xã hội tạo nền tảng cho đời sống gia đình|Chương trình hỗ trợ sinh kế giúp các hộ tăng thu nhập
+26|Kế thừa truyền thống và tiếp thu tiến bộ|Kết hợp giá trị gia đình tốt đẹp với thành tựu nhân loại|Gia đình giữ đạo hiếu đồng thời tiếp nhận cách nuôi dạy tôn trọng trẻ
+26|Phong trào xây dựng gia đình văn hóa|Chú trọng chất lượng thực hiện phong trào tại cộng đồng|Khu dân cư cải tiến việc bình xét danh hiệu gia đình văn hóa
+`.trim().split('\n').map(r=>r.split('|'));
+const names=['Giai cấp công nhân','CNXH và thời kỳ quá độ','Dân chủ và nhà nước XHCN','Cơ cấu xã hội và liên minh giai cấp','Dân tộc và tôn giáo','Gia đình'],types=['Nhận biết','Vận dụng'];
+const bank=facts.flatMap(([page,term,def,ex],i)=>[0,1].map(t=>{
+let others=Array.from({length:5},(_,j)=>5*Math.floor(i/5)+j).filter(j=>j!==i);others.splice((i+t)%4,1);
+let a=[i,...others].map(j=>facts[j][t?3:1]);
+return {id:2*i+t,c:2+Math.floor(i/25),page,t,q:t?'Ví dụ nào minh họa rõ nhất cho nội dung “'+term+'”?':def+'. Nhận định này nói đến nội dung nào?',a,why:term+' — '+def+'. Ví dụ: '+ex+'.'}
+}));
+const $=id=>document.getElementById(id),show=h=>$('app').innerHTML='<section>'+h+'</section>',mix=a=>{for(let i=a.length-1;i>0;i--){let j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+let s,timer,storeOK=true;try{s=JSON.parse(localStorage.getItem('cnxh300v1'))}catch{storeOK=false}
+function save(){try{localStorage.setItem('cnxh300v1',JSON.stringify(s))}catch{storeOK=false}}
+function home(){clearInterval(timer);show((s?'<nav><b>'+ (s.done?'Bài gần nhất':'Bài đang làm')+' · '+s.a.filter(x=>x.p!==null).length+'/'+s.a.length+' câu</b><button onclick="draw()">'+(s.done?'Xem kết quả':'Tiếp tục')+' →</button></nav>':'')+'<div class="grid"><div><h2>01 &nbsp; Chọn nội dung</h2><label>Chương<select id="ch" onchange="sizes()"><option value="0">Tất cả 6 chương</option>'+names.map((x,i)=>'<option value="'+(i+2)+'">'+(i+2)+'. '+x+'</option>').join('')+'</select></label><label>Dạng câu hỏi<select id="kind" onchange="sizes()"><option value="2">Kết hợp hai dạng</option><option value="0">Nhận biết</option><option value="1">Vận dụng</option></select></label><small>Mỗi chương gồm 25 ý. Mỗi ý có một câu nhận biết và một câu chọn ví dụ.</small></div><div><h2>02 &nbsp; Thiết lập bài làm</h2><label>Số câu<select id="size"></select></label><label>Chế độ<select id="mode"><option value="0">Ôn tập · Giải thích ngay</option>'+[10,15,30,40,45,50,60,90,120,180].map(n=>'<option value="'+n+'">Thi thử · '+n+' phút</option>').join('')+'</select></label><label><input type=checkbox checked id="random"> Trộn câu hỏi và đáp án</label><button class="main wide" onclick="start()">Bắt đầu làm bài →</button></div></div><p><small>'+(storeOK?'Bài mới thay thế bài đã lưu trên trình duyệt này. Đồng hồ thi vẫn chạy khi bạn rời trang.':'Trình duyệt đang chặn lưu tiến độ.')+'</small></p>');sizes()}
+function pool(){return bank.filter(x=>(!+$('ch').value||x.c==$('ch').value)&&($('kind').value==2||x.t==$('kind').value))}
+function sizes(){let n=pool().length;$('size').innerHTML=[5,10,15,20,25,30,40,50,75,100,150,200,250,300].filter(k=>k<=n).map(k=>'<option value="'+k+'" '+(k===Math.min(n,50)?'selected':'')+'>'+k+' câu'+(k===n?' · Tất cả':'')+'</option>').join('')}
+function choose(list,n,r){
+let seen=new Set(),first=[],rest=[];
+for(let x of r?mix([...list]):list){let k=x.id>>1;(seen.has(k)?rest:first).push(x);seen.add(k)}
+let a=first.concat(rest).slice(0,n);return r?mix(a):a}
+function start(retry=false){
+if(!retry&&s&&!s.done&&!confirm('Bắt đầu bài mới sẽ thay bài đang làm. Tiếp tục?'))return;
+let r=retry||$('random').checked,m=retry?0:+$('mode').value,list=retry?s.a.filter(x=>x.p!==0).map(x=>bank[x.id]):choose(pool(),+$('size').value,r);
+s={a:list.map(x=>({id:x.id,p:null,o:r?mix([0,1,2,3]):[0,1,2,3].map(v=>(v+Math.floor(x.id*1.73)+2)%4)})),i:0,end:m?Date.now()+60000*m:0,done:false};go(0)}
+function go(i){s.i=i;draw();scrollTo(0,0)}
+function tick(){let n=Math.ceil((s.end-Date.now())/1000);if(n<=0){finish(true);return}$('clock').textContent='◷ '+Math.floor(n/60)+':'+String(n%60).padStart(2,'0')}
+function pick(v){if(s.end&&Date.now()>=s.end)return finish(true);let x=s.a[s.i];if(!s.done&&(s.end||x.p===null)){x.p=v;draw()}}
+function finish(auto=false){if(auto||confirm('Còn '+s.a.filter(x=>x.p===null).length+' câu chưa chọn. Nộp bài?')){s.done=true;draw();scrollTo(0,0)}}
+function why(q,p){let other=p?facts.find(f=>f[q.t?3:1]===q.a[p]):null;return '<div class="why">'+q.why+(other?'<br><br><b>Phân biệt với lựa chọn của bạn</b><br>'+other[1]+' — '+other[2]+'.':'')+'<br><small>PDF chương '+q.c+' · Trang '+q.page+'</small></div>'}
+function draw(){clearInterval(timer);save();let {a,i,end}=s,x=a[i],q=bank[x.id],n=a.length,k=a.filter(y=>y.p===0).length,d=a.filter(y=>y.p!==null).length;
+if(s.done){
+let stats=names.map((name,j)=>{let g=a.filter(y=>bank[y.id].c===j+2);return g.length?'<nav><span>Chương '+(j+2)+' · '+name+'</span><b>'+g.filter(y=>y.p===0).length+'/'+g.length+'</b></nav>':''}).join('');
+show('<nav><strong>'+(10*k/n).toFixed(2)+'/10</strong><button onclick="home()">Chọn đề mới</button></nav><p>'+k+' đúng · '+(d-k)+' sai · '+(n-d)+' bỏ trống</p>'+stats+(k<n?'<p><button class="main" onclick="start(true)">Ôn lại '+(n-k)+' câu sai và bỏ trống</button></p>':'<p>Chính xác toàn bộ!</p>')+'<h2>Đối chiếu đáp án</h2><label><input type=checkbox onchange="document.querySelectorAll(\'.right\').forEach(el=>el.hidden=this.checked)"> Chỉ xem câu sai và bỏ trống</label>'+a.map((y,j)=>{let z=bank[y.id];return '<article class="'+(y.p===0?'right':'')+'"><b>'+(j+1)+'. '+z.q+'</b>'+(y.p!==0?'<p class="bad">'+(y.p===null?'Bỏ trống':'Bạn chọn · '+z.a[y.p])+'</p>':'')+'<p class="ok">✓ '+z.a[0]+'</p>'+why(z,y.p)+'</article>'}).join(''));return}
+let reveal=!end&&x.p!==null;
+show('<nav><button onclick="home()">← Trang chủ</button><b>Câu '+(i+1)+'/'+n+'</b><span id="clock">'+k+' đúng</span></nav><progress max="'+n+'" value="'+d+'"></progress><small>Chương '+q.c+' · '+types[q.t]+' · Đã chọn '+d+'/'+n+'</small><h2>'+q.q+'</h2>'+x.o.map((v,j)=>'<button class="opt '+(reveal?(v===0?'ok':v===x.p?'bad':''):v===x.p?'sel':'')+'" onclick="pick('+v+')"><b>'+'ABCD'[j]+'</b>'+q.a[v]+'</button>').join('')+(reveal?'<b>'+(x.p===0?'✓ Đúng rồi!':'Đáp án đúng là '+'ABCD'[x.o.indexOf(0)])+'</b>'+why(q,x.p):'')+'<nav><button '+(!i?'disabled':'')+' onclick="go(s.i-1)">← Trước</button><button onclick="finish()">Nộp bài</button>'+(i<n-1?'<button class="main" onclick="go(s.i+1)">Tiếp →</button>':'')+'</nav><details '+(n<=50?'open':'')+'><summary>Danh sách câu hỏi</summary><div class="map">'+a.map((y,j)=>'<button class="'+(j===i?'cur ':'')+(y.p===null?'':end?'sel':y.p===0?'ok':'bad')+'" onclick="go('+j+')">'+(j+1)+'</button>').join('')+'</div></details>'+(d<n?'<button onclick="go(s.a.findIndex(x=>x.p===null))">Tới câu chưa làm</button>':''));
+if(end){timer=setInterval(tick,500);tick()}}
 home()
 </script></html>
